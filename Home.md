@@ -1,4 +1,4 @@
-![Logo](https://guidepowerplatform.com/wp-content/uploads/2021/07/Shopify-PP.png)
+                                         ![Logo](https://guidepowerplatform.com/wp-content/uploads/2021/07/Shopify-PP.png)
 
 Welcome to the PowerAutomate-Shopify wiki!
 
